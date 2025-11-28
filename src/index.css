@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+.Navbar {
+  background-color: #333;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: outfit;
+
+}
+
+.logo {
+  width: 50px;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  color: white;
+  font-weight: bold;
+}
+.App {
+  width: 80%;
+  margin: auto;
+}
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  color: #49557e;
+  font-size: 18px;
+}
+@keyframes fadeIn {
+0%{
+   opacity: 0;
+}
+100%{
+  opacity: 1;
+}
+}
